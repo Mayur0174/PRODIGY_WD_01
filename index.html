@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Interactive Navigation</title>
+    <!-- Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-900">
+
+    <!-- Navigation Menu -->
+    <nav id="navbar" class="navbar">
+        <div class="container">
+            <!-- Logo -->
+            <a href="#home" class="logo">AURA.</a>
+
+            <!-- Menu Items -->
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <!-- Hamburger Menu for Mobile -->
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="content-section hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Advanced Navigation</h1>
+                <p class="hero-subtitle">Scroll to experience the dynamic effects.</p>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="content-section">
+            <div class="text-center max-w-4xl w-full">
+                <h2 class="section-title">Our Features</h2>
+                <p class="section-subtitle">Discover what makes our service unique and powerful.</p>
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+                        <svg class="w-12 h-12 mb-4 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        <h3 class="text-xl font-bold mb-2">Blazing Fast</h3>
+                        <p class="text-gray-400">Experience unparalleled speed and performance with our optimized infrastructure.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                         <svg class="w-12 h-12 mb-4 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        <h3 class="text-xl font-bold mb-2">Secure by Design</h3>
+                        <p class="text-gray-400">Your data is protected with end-to-end encryption and robust security protocols.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+                        <svg class="w-12 h-12 mb-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9V3m0 18a9 9 0 009-9m-9 9a9 9 0 00-9-9"></path></svg>
+                        <h3 class="text-xl font-bold mb-2">24/7 Support</h3>
+                        <p class="text-gray-400">Our dedicated support team is available around the clock to assist you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="content-section">
+            <div class="text-center max-w-5xl w-full">
+                <h2 class="section-title">Pricing Plans</h2>
+                <p class="section-subtitle">Choose a plan that fits your needs. Simple and transparent pricing.</p>
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Pricing Plan 1: Basic -->
+                    <div class="pricing-card">
+                        <h3 class="text-2xl font-bold mb-2">Basic</h3>
+                        <p class="text-4xl font-bold my-4">$10<span class="text-lg font-normal text-gray-400">/mo</span></p>
+                        <ul class="text-gray-300 space-y-2 my-6">
+                            <li>10 GB Storage</li>
+                            <li>1 User Account</li>
+                            <li>Basic Analytics</li>
+                            <li>Email Support</li>
+                        </ul>
+                        <button class="pricing-btn">Get Started</button>
+                    </div>
+                    <!-- Pricing Plan 2: Pro (Featured) -->
+                    <div class="pricing-card featured">
+                        <span class="featured-badge">Most Popular</span>
+                        <h3 class="text-2xl font-bold mb-2">Pro</h3>
+                        <p class="text-4xl font-bold my-4">$25<span class="text-lg font-normal text-gray-400">/mo</span></p>
+                        <ul class="text-gray-300 space-y-2 my-6">
+                            <li>50 GB Storage</li>
+                            <li>5 User Accounts</li>
+                            <li>Advanced Analytics</li>
+                            <li>Priority Support</li>
+                        </ul>
+                        <button class="pricing-btn-featured">Get Started</button>
+                    </div>
+                    <!-- Pricing Plan 3: Enterprise -->
+                    <div class="pricing-card">
+                        <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
+                        <p class="text-4xl font-bold my-4">$50<span class="text-lg font-normal text-gray-400">/mo</span></p>
+                        <ul class="text-gray-300 space-y-2 my-6">
+                            <li>Unlimited Storage</li>
+                            <li>Unlimited Users</li>
+                            <li>Full API Access</li>
+                            <li>Dedicated Support</li>
+                        </ul>
+                        <button class="pricing-btn">Get Started</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <div class="max-w-4xl w-full grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop" alt="Our Team" class="rounded-lg shadow-2xl">
+                </div>
+                <div class="text-left">
+                    <h2 class="section-title text-left">About Us</h2>
+                    <p class="mt-4 text-gray-300 leading-relaxed">We are a passionate team of developers, designers, and strategists dedicated to creating innovative solutions that empower our clients. Our mission is to push the boundaries of technology and deliver exceptional user experiences.</p>
+                    <p class="mt-4 text-gray-300 leading-relaxed">Founded in 2025, Aura has been at the forefront of digital transformation, helping businesses of all sizes thrive in an ever-changing landscape.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="content-section">
+            <div class="text-center max-w-2xl w-full">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Have a question or want to work together? Send us a message!</p>
+                <form class="mt-12 text-left">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <input type="text" placeholder="Your Name" class="form-input">
+                        <input type="email" placeholder="Your Email" class="form-input">
+                    </div>
+                    <textarea placeholder="Your Message" rows="5" class="form-input mt-6 w-full"></textarea>
+                    <button type="submit" class="w-full mt-6 pricing-btn-featured">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- External JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
